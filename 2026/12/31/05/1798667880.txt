@@ -1,0 +1,1 @@
+{"message": "success", "iss_position": {"latitude": "50.3869", "longitude": "47.7338"}, "timestamp": 1798667879}
